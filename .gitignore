@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+env/
+ENV/
+.venv/
+
+.ipynb_checkpoints
+
+.DS_Store
+Thumbs.db
+
+*.log
+.vscode/
+.idea/
+
+build/
+dist/
+*.egg-info/
+build/
+dist/
+*.egg-info/
+
+# Model files (OPTIONAL)
+# If model is large (>50MB), ignore it
+# Otherwise keep it tracked
+# Uncomment if needed:
+# *.pkl
+# *.joblib
+
+# data/
+# datasets/
+# *.csv
+
+.env
